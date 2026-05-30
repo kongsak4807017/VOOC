@@ -1,0 +1,44 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - img [ref=e7]
+    - heading "VOOC TELEMEDICINE" [level=1] [ref=e9]
+    - generic [ref=e10]: Virtual OPD Operation Center
+    - generic [ref=e11]: เขตสุขภาพที่ 1 กระทรวงสาธารณสุข ประเทศไทย
+  - generic [ref=e12]:
+    - button "Single Sign-On" [ref=e13] [cursor=pointer]:
+      - img [ref=e14]
+      - text: Single Sign-On
+    - button "Provider ID" [ref=e17] [cursor=pointer]:
+      - img [ref=e18]
+      - text: Provider ID
+    - button "ThaiD Digital ID" [ref=e21] [cursor=pointer]:
+      - img [ref=e22]
+      - text: ThaiD Digital ID
+  - generic [ref=e28]:
+    - button "พยาบาล / สังกัด รพ." [ref=e29] [cursor=pointer]:
+      - img [ref=e30]
+      - text: พยาบาล / สังกัด รพ.
+    - button "แพทย์ผู้เชี่ยวชาญ" [ref=e32] [cursor=pointer]:
+      - img [ref=e33]
+      - text: แพทย์ผู้เชี่ยวชาญ
+  - generic [ref=e36]:
+    - generic [ref=e37]: DUMMY ID (Demo Login)
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: NUR-MJC-001
+        - generic [ref=e41]: PIN 123456
+        - generic [ref=e42]: Mae Chan Hospital
+      - generic [ref=e43]:
+        - generic [ref=e44]: NUR-CRH-002
+        - generic [ref=e45]: PIN 234567
+        - generic [ref=e46]: Chiangrai Prachanukroh Hospital
+  - generic [ref=e47]:
+    - generic [ref=e48]:
+      - generic [ref=e49]: สังกัดโรงพยาบาล (Intranet / LAN IP Mapping)
+      - generic [ref=e50]: รพ.แม่จัน (Auto)
+    - generic [ref=e51]:
+      - generic [ref=e52]: รหัสผ่านความปลอดภัย (MOPH Single Sign-On)
+      - generic [ref=e53]:
+        - textbox [ref=e54]: "123456"
+        - img [ref=e56]
+    - button "ยืนยันล็อกอินเข้าทำงาน" [ref=e59] [cursor=pointer]

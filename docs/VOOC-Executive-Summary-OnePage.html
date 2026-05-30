@@ -1,0 +1,331 @@
+﻿<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOOC Executive Summary Brief</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --ink: #0f172a;
+      --muted: #475569;
+      --brand: #0b5fff;
+      --ok: #059669;
+      --warn: #d97706;
+      --card: #ffffff;
+      --line: #dbe4f0;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      color: var(--ink);
+    }
+
+    .a4 {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: var(--card);
+      padding: 14mm 14mm 12mm;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .top-accent {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 10mm;
+      background: linear-gradient(90deg, #0b5fff, #2c8bff 45%, #38bdf8);
+    }
+
+    .header {
+      margin-top: 8mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10mm;
+    }
+
+    .title {
+      font-size: 10mm;
+      line-height: 1.05;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      margin: 0;
+    }
+
+    .subtitle {
+      margin-top: 3mm;
+      font-size: 3.7mm;
+      color: var(--muted);
+      max-width: 130mm;
+      line-height: 1.45;
+    }
+
+    .meta {
+      text-align: right;
+      font-size: 3.2mm;
+      color: var(--muted);
+      line-height: 1.5;
+      padding-top: 1mm;
+      min-width: 45mm;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 4mm;
+      margin-top: 7mm;
+    }
+
+    .kpi {
+      border: 1px solid var(--line);
+      border-radius: 3mm;
+      padding: 4mm;
+      background: linear-gradient(180deg, #ffffff, #f8fbff);
+    }
+
+    .kpi .label {
+      font-size: 3mm;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 700;
+    }
+
+    .kpi .value {
+      font-size: 7.2mm;
+      font-weight: 800;
+      line-height: 1;
+      margin-top: 2mm;
+      color: var(--brand);
+    }
+
+    .kpi .note {
+      margin-top: 1.5mm;
+      font-size: 3mm;
+      color: var(--muted);
+    }
+
+    .section {
+      margin-top: 6mm;
+      border: 1px solid var(--line);
+      border-radius: 3mm;
+      padding: 4.5mm;
+      background: #fff;
+    }
+
+    .section h2 {
+      margin: 0 0 3mm;
+      font-size: 4.5mm;
+      line-height: 1.2;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 5mm;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 4.5mm;
+      line-height: 1.4;
+      font-size: 3.25mm;
+      color: #111827;
+    }
+
+    li { margin-bottom: 1.6mm; }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3mm;
+      margin-top: 2mm;
+    }
+
+    .phase {
+      border: 1px solid var(--line);
+      border-radius: 2.5mm;
+      padding: 2.8mm;
+      background: #fbfdff;
+    }
+
+    .phase .p {
+      font-size: 2.8mm;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .phase .t {
+      margin-top: 1mm;
+      font-size: 3.2mm;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .phase .d {
+      margin-top: 1mm;
+      font-size: 2.9mm;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .risk {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.8mm 2.2mm;
+      border-radius: 999px;
+      font-size: 2.7mm;
+      font-weight: 700;
+      margin-right: 1.2mm;
+      margin-bottom: 1.2mm;
+    }
+
+    .pill.ok { background: #dcfce7; color: #065f46; }
+    .pill.warn { background: #fef3c7; color: #92400e; }
+
+    .footer {
+      margin-top: 5mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--line);
+      padding-top: 3mm;
+      font-size: 3mm;
+      color: var(--muted);
+    }
+
+    .decision {
+      font-size: 3.2mm;
+      color: #111827;
+    }
+
+    .decision b { color: var(--brand); }
+  </style>
+</head>
+<body>
+  <div class="a4">
+    <div class="top-accent"></div>
+
+    <header class="header">
+      <div>
+        <h1 class="title">VOOC Production Integration<br/>Executive Summary Brief</h1>
+        <div class="subtitle">
+          สรุปสำหรับผู้บริหาร: แนวทางยกระดับ VOOC จากระบบจำลอง (SQLite/Demo)
+          สู่การเชื่อมต่อ API และฐานข้อมูลจริงรายโรงพยาบาลอย่างปลอดภัย วัดผลได้ และขยายผลได้ทั้งเขต
+        </div>
+      </div>
+      <div class="meta">
+        หน่วยงาน: VOOC Telemedicine<br/>
+        วันที่: 30 พฤษภาคม 2026<br/>
+        เอกสาร: One-page A4 Brief
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="kpi">
+        <div class="label">Business Goal</div>
+        <div class="value">99.5%</div>
+        <div class="note">Service availability target</div>
+      </article>
+      <article class="kpi">
+        <div class="label">Pilot Scope</div>
+        <div class="value">2 รพ.</div>
+        <div class="note">เริ่มจากรพ.หลัก + รพ.เครือข่าย</div>
+      </article>
+      <article class="kpi">
+        <div class="label">Time Rollout</div>
+        <div class="value">2 สัปดาห์</div>
+        <div class="note">จนถึงใช้งานจริงระยะแรก</div>
+      </article>
+    </section>
+
+    <section class="section two-col">
+      <div>
+        <h2>Executive Highlights</h2>
+        <ul>
+          <li>ย้ายจากข้อมูลจำลองสู่ข้อมูลจริง โดยยังคง workflow เดิมของพยาบาล/แพทย์</li>
+          <li>ออกแบบเป็น Multi-hospital integration: ตั้งค่าการเชื่อมต่อแยกตาม รพ. ได้</li>
+          <li>ลดความเสี่ยงด้วยการ rollout แบบทีละเฟส: Read-only → Write-back → Hardening</li>
+          <li>กำหนด Security baseline ครบ: RBAC, Encryption, Audit trail, Least privilege</li>
+          <li>รองรับการขยายเขตสุขภาพด้วย adapter pattern ไม่ผูกโค้ดกับฐานข้อมูลเดียว</li>
+        </ul>
+      </div>
+      <div>
+        <h2>สิ่งที่ผู้บริหารต้องอนุมัติ</h2>
+        <ul>
+          <li>เลือกโรงพยาบาลนำร่อง 2 แห่ง พร้อมเจ้าของระบบฝั่ง รพ.</li>
+          <li>อนุมัติบัญชีเชื่อมต่อ DB/HIS แบบ Read-only เพื่อเริ่ม Phase A</li>
+          <li>กำหนด KPI ร่วม: latency, success rate, sync completeness</li>
+          <li>อนุมัติกรอบความมั่นคงปลอดภัยข้อมูล (PDPA + infra controls)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Implementation Roadmap (4 Phases)</h2>
+      <div class="timeline">
+        <div class="phase">
+          <div class="p">Phase A</div>
+          <div class="t">Read-only Integration</div>
+          <div class="d">เชื่อมข้อมูลผู้ป่วย/แพทย์จริง 1-2 รพ. โดยยังไม่เขียนกลับ HIS</div>
+        </div>
+        <div class="phase">
+          <div class="p">Phase B</div>
+          <div class="t">Multi-Hospital Config</div>
+          <div class="d">เพิ่มหน้าตั้งค่า DB/API แยกตาม รพ. พร้อม Test Connection</div>
+        </div>
+        <div class="phase">
+          <div class="p">Phase C</div>
+          <div class="t">Write-back Workflow</div>
+          <div class="d">ส่งผล consult/sync HIS แบบ idempotent + retry mechanism</div>
+        </div>
+        <div class="phase">
+          <div class="p">Phase D</div>
+          <div class="t">Hardening & Scale</div>
+          <div class="d">Monitoring, alerting, SLA dashboard และขยายใช้งานระดับเขต</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section risk">
+      <div>
+        <h2>Risk & Mitigation</h2>
+        <ul>
+          <li><span class="pill warn">High</span> ข้อมูลต่าง schema ระหว่าง รพ. → ใช้ mapping layer ต่อ รพ.</li>
+          <li><span class="pill warn">High</span> การเปิดสิทธิ์เกินจำเป็น → บังคับ least-privilege account</li>
+          <li><span class="pill ok">Medium</span> ระบบสะดุดระหว่างย้าย → ใช้ feature flag + rollback path</li>
+          <li><span class="pill ok">Medium</span> ข้อมูลไวรั่วไหล → encrypt at rest + transport TLS</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Success Criteria</h2>
+        <ul>
+          <li>เคส consult ที่ดึงจากข้อมูลจริงสำเร็จ ≥ 98%</li>
+          <li>ค่าเฉลี่ย response time API สำคัญ ≤ 2 วินาที</li>
+          <li>ไม่มี critical security finding ใน pre-go-live audit</li>
+          <li>ทีมพยาบาล/แพทย์ใช้ flow เดิมได้ โดยไม่ต้อง retrain มาก</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="decision"><b>Decision Request:</b> อนุมัติเริ่มโครงการระยะนำร่อง (Phase A-B) พร้อมทรัพยากร integration</div>
+      <div>VOOC Strategy Office</div>
+    </footer>
+  </div>
+</body>
+</html>

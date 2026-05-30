@@ -1,0 +1,85 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "VOOC Production Integration Executive Summary Brief" [level=1] [ref=e6]:
+        - text: VOOC Production Integration
+        - text: Executive Summary Brief
+      - generic [ref=e7]: "สรุปสำหรับผู้บริหาร: แนวทางยกระดับ VOOC จากระบบจำลอง (SQLite/Demo) สู่การเชื่อมต่อ API และฐานข้อมูลจริงรายโรงพยาบาลอย่างปลอดภัย วัดผลได้ และขยายผลได้ทั้งเขต"
+    - generic [ref=e8]:
+      - text: "หน่วยงาน: VOOC Telemedicine"
+      - text: "วันที่: 30 พฤษภาคม 2026"
+      - text: "เอกสาร: One-page A4 Brief"
+  - generic [ref=e9]:
+    - article [ref=e10]:
+      - generic [ref=e11]: Business Goal
+      - generic [ref=e12]: 99.5%
+      - generic [ref=e13]: Service availability target
+    - article [ref=e14]:
+      - generic [ref=e15]: Pilot Scope
+      - generic [ref=e16]: 2 รพ.
+      - generic [ref=e17]: เริ่มจากรพ.หลัก + รพ.เครือข่าย
+    - article [ref=e18]:
+      - generic [ref=e19]: Time To Value
+      - generic [ref=e20]: 8-12 สัปดาห์
+      - generic [ref=e21]: จนถึงใช้งานจริงระยะแรก
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - heading "Executive Highlights" [level=2] [ref=e24]
+      - list [ref=e25]:
+        - listitem [ref=e26]: ย้ายจากข้อมูลจำลองสู่ข้อมูลจริง โดยยังคง workflow เดิมของพยาบาล/แพทย์
+        - listitem [ref=e27]: "ออกแบบเป็น Multi-hospital integration: ตั้งค่าการเชื่อมต่อแยกตาม รพ. ได้"
+        - listitem [ref=e28]: "ลดความเสี่ยงด้วยการ rollout แบบทีละเฟส: Read-only → Write-back → Hardening"
+        - listitem [ref=e29]: "กำหนด Security baseline ครบ: RBAC, Encryption, Audit trail, Least privilege"
+        - listitem [ref=e30]: รองรับการขยายเขตสุขภาพด้วย adapter pattern ไม่ผูกโค้ดกับฐานข้อมูลเดียว
+    - generic [ref=e31]:
+      - heading "สิ่งที่ผู้บริหารต้องอนุมัติ" [level=2] [ref=e32]
+      - list [ref=e33]:
+        - listitem [ref=e34]: เลือกโรงพยาบาลนำร่อง 2 แห่ง พร้อมเจ้าของระบบฝั่ง รพ.
+        - listitem [ref=e35]: อนุมัติบัญชีเชื่อมต่อ DB/HIS แบบ Read-only เพื่อเริ่ม Phase A
+        - listitem [ref=e36]: "กำหนด KPI ร่วม: latency, success rate, sync completeness"
+        - listitem [ref=e37]: อนุมัติกรอบความมั่นคงปลอดภัยข้อมูล (PDPA + infra controls)
+  - generic [ref=e38]:
+    - heading "Implementation Roadmap (4 Phases)" [level=2] [ref=e39]
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]: Phase A
+        - generic [ref=e43]: Read-only Integration
+        - generic [ref=e44]: เชื่อมข้อมูลผู้ป่วย/แพทย์จริง 1-2 รพ. โดยยังไม่เขียนกลับ HIS
+      - generic [ref=e45]:
+        - generic [ref=e46]: Phase B
+        - generic [ref=e47]: Multi-Hospital Config
+        - generic [ref=e48]: เพิ่มหน้าตั้งค่า DB/API แยกตาม รพ. พร้อม Test Connection
+      - generic [ref=e49]:
+        - generic [ref=e50]: Phase C
+        - generic [ref=e51]: Write-back Workflow
+        - generic [ref=e52]: ส่งผล consult/sync HIS แบบ idempotent + retry mechanism
+      - generic [ref=e53]:
+        - generic [ref=e54]: Phase D
+        - generic [ref=e55]: Hardening & Scale
+        - generic [ref=e56]: Monitoring, alerting, SLA dashboard และขยายใช้งานระดับเขต
+  - generic [ref=e57]:
+    - generic [ref=e58]:
+      - heading "Risk & Mitigation" [level=2] [ref=e59]
+      - list [ref=e60]:
+        - listitem [ref=e61]:
+          - generic [ref=e62]: High
+          - text: ข้อมูลต่าง schema ระหว่าง รพ. → ใช้ mapping layer ต่อ รพ.
+        - listitem [ref=e63]:
+          - generic [ref=e64]: High
+          - text: การเปิดสิทธิ์เกินจำเป็น → บังคับ least-privilege account
+        - listitem [ref=e65]:
+          - generic [ref=e66]: Medium
+          - text: ระบบสะดุดระหว่างย้าย → ใช้ feature flag + rollback path
+        - listitem [ref=e67]:
+          - generic [ref=e68]: Medium
+          - text: ข้อมูลไวรั่วไหล → encrypt at rest + transport TLS
+    - generic [ref=e69]:
+      - heading "Success Criteria" [level=2] [ref=e70]
+      - list [ref=e71]:
+        - listitem [ref=e72]: เคส consult ที่ดึงจากข้อมูลจริงสำเร็จ ≥ 98%
+        - listitem [ref=e73]: ค่าเฉลี่ย response time API สำคัญ ≤ 2 วินาที
+        - listitem [ref=e74]: ไม่มี critical security finding ใน pre-go-live audit
+        - listitem [ref=e75]: ทีมพยาบาล/แพทย์ใช้ flow เดิมได้ โดยไม่ต้อง retrain มาก
+  - contentinfo [ref=e76]:
+    - generic [ref=e77]: "Decision Request: อนุมัติเริ่มโครงการระยะนำร่อง (Phase A-B) พร้อมทรัพยากร integration"
+    - generic [ref=e78]: VOOC Strategy Office

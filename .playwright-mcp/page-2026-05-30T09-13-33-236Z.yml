@@ -1,0 +1,33 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - img [ref=e7]
+    - heading "VOOC TELEMEDICINE" [level=1] [ref=e9]
+    - generic [ref=e10]: Virtual OPD Operation Center
+    - generic [ref=e11]: "เน€เธ\x82เธ•เธชเธธเธ\x82เธ เธฒเธ\x9eเธ—เธตเน\x88 1 เธ\x81เธฃเธฐเธ—เธฃเธงเธ\x87เธชเธฒเธ\x98เธฒเธฃเธ“เธชเธธเธ\x82 เธ\x9bเธฃเธฐเน€เธ—เธจเน\x84เธ—เธข"
+  - generic [ref=e12]:
+    - button "Single Sign-On" [ref=e13] [cursor=pointer]:
+      - img [ref=e14]
+      - text: Single Sign-On
+    - button "Provider ID" [ref=e17] [cursor=pointer]:
+      - img [ref=e18]
+      - text: Provider ID
+    - button "ThaiD Digital ID" [ref=e21] [cursor=pointer]:
+      - img [ref=e22]
+      - text: ThaiD Digital ID
+  - generic [ref=e28]:
+    - 'button "เธเธขเธฒเธเธฒเธฅ / เธชเธฑเธเธเธฑเธ” เธฃเธ." [ref=e29] [cursor=pointer]':
+      - img [ref=e30]
+      - text: "เธ\x9eเธขเธฒเธ\x9aเธฒเธฅ / เธชเธฑเธ\x87เธ\x81เธฑเธ” เธฃเธ\x9e."
+    - 'button "เนเธเธ—เธขเนเธเธนเนเน€เธเธตเนเธขเธงเธเธฒเธ" [ref=e32] [cursor=pointer]':
+      - img [ref=e33]
+      - text: "เน\x81เธ\x9eเธ—เธขเน\x8cเธ\x9cเธนเน\x89เน€เธ\x8aเธตเน\x88เธขเธงเธ\x8aเธฒเธ\x8d"
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: "เธชเธฑเธ\x87เธ\x81เธฑเธ”เน\x82เธฃเธ\x87เธ\x9eเธขเธฒเธ\x9aเธฒเธฅ (Intranet / LAN IP Mapping)"
+      - generic [ref=e39]: รพ.แม่จัน (Auto)
+    - generic [ref=e40]:
+      - generic [ref=e41]: "เธฃเธซเธฑเธชเธ\x9cเน\x88เธฒเธ\x99เธ\x84เธงเธฒเธกเธ\x9bเธฅเธญเธ”เธ เธฑเธข (MOPH Single Sign-On)"
+      - generic [ref=e42]:
+        - textbox [ref=e43]: "123456"
+        - img [ref=e45]
+    - 'button "เธขเธทเธเธขเธฑเธเธฅเนเธญเธเธญเธดเธเน€เธเนเธฒเธ—เธณเธเธฒเธ" [ref=e48] [cursor=pointer]'
